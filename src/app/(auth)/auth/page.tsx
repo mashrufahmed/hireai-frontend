@@ -1,3 +1,5 @@
+import Auth from '@/components/auth/auth';
+
 export default function page() {
-  return <div>page</div>;
+  return <Auth />;
 }

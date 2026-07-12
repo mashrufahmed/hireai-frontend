@@ -1,6 +1,5 @@
 import { Logo } from '@/components/logo';
 import { cn } from '@/lib/utils';
-import { Avatar, Badge, Button, Input } from '@heroui/react';
 
 import {
   BarChart3,
@@ -17,6 +16,10 @@ import {
 } from 'lucide-react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import { Avatar, AvatarFallback } from './ui/avatar';
+import { Badge } from './ui/badge';
+import { Button } from './ui/button';
+import { Input } from './ui/input';
 
 type NavItem = {
   to: string;
@@ -159,9 +162,9 @@ export function AppShell({
                 <span className="absolute right-1.5 top-1.5 size-1.5 rounded-full bg-destructive" />
               </Link>
               <Avatar className="size-8">
-                <Avatar.Fallback className="bg-primary/10 text-xs font-semibold text-primary">
+                <AvatarFallback className="bg-primary/10 text-xs font-semibold text-primary">
                   AR
-                </Avatar.Fallback>
+                </AvatarFallback>
               </Avatar>
             </div>
           </header>
